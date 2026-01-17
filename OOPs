@@ -1,0 +1,238 @@
+#Create a class Student with attributes name and age. Create two objects and print their details.
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+s1 = Student("Alice", 20)
+s2 = Student("Bob", 22)
+
+print(s1.name, s1.age)
+print(s2.name, s2.age)
+#Create a class Car with attributes brand and price. Write a method show_details() to print car details. Create two car objects and call the method.
+class Car:
+    def __init__(self, brand, price):
+        self.brand = brand
+        self.price = price
+
+    def show_details(self):
+        print("Brand:", self.brand)
+        print("Price:", self.price)
+
+c1 = Car("Toyota", 1500000)
+c2 = Car("Honda", 1400000)
+
+c1.show_details()
+c2.show_details()
+Q3.
+#Create a class Employee with name and salary. Use the init() method to initialize values and print them using an object.
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+emp = Employee("John", 50000)
+print(emp.name, emp.salary)
+Q4.
+#Create a class Mobile with brand and model. Create three objects and print their information.
+class Mobile:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+m1 = Mobile("Samsung", "S23")
+m2 = Mobile("Apple", "iPhone 14")
+m3 = Mobile("OnePlus", "11")
+print(m1.brand, m1.model)
+print(m2.brand, m2.model)
+print(m3.brand, m3.model)
+Q5.
+#Create a class Book with attributes title and author. Write a method display() to show book details.
+class Book:
+    def __init__(self, title, author):
+        self.title = title
+        self.author = author
+
+    def display(self):
+        print("Title:", self.title)
+        print("Author:", self.author)
+
+b = Book("Python Basics", "Guido")
+b.display()
+Q6.
+#Create a class College with a class variable college_name and an instance variable student_name. Create two student objects and print both variables.
+class College:
+    college_name = "ABC College"
+
+    def __init__(self, student_name):
+        self.student_name = student_name
+
+s1 = College("Rahul")
+s2 = College("Anita")
+print(College.college_name, s1.student_name)
+print(College.college_name, s2.student_name)
+Q7.
+#Create a class Bike with attributes brand and color. Create an object and call a method start() that prints
+"  bike is starting".
+class Bike:
+    def __init__(self, brand, color):
+        self.brand = brand
+        self.color = color
+
+    def start(self):
+        print(self.color, self.brand, "bike is starting")
+
+b = Bike("Yamaha", "Red")
+b.start()
+Q8.
+#Create a class Laptop with brand and RAM. Create two objects and print their values separately.
+class Laptop:
+    def __init__(self, brand, ram):
+        self.brand = brand
+        self.ram = ram
+l1 = Laptop("Dell", "8GB")
+l2 = Laptop("HP", "16GB")
+
+print(l1.brand, l1.ram)
+print(l2.brand, l2.ram)
+Q9.
+#Create a class Teacher with name and subject. Use constructor to initialize values and display them using a method.
+class Teacher:
+    def __init__(self, name, subject):
+        self.name = name
+        self.subject = subject
+
+    def display(self):
+        print("Name:", self.name)
+        print("Subject:", self.subject)
+
+t = Teacher("Mrs. Sharma", "Maths")
+t.display()
+Q10.
+#Create a class Company with a class variable company_name = "Infosys" and an instance variable employee_name. Create two employee objects and print their details.
+class Company:
+    company_name = "Infosys"
+
+    def __init__(self, employee_name):
+        self.employee_name = employee_name
+
+e1 = Company("Amit")
+e2 = Company("Neha")
+
+print(Company.company_name, e1.employee_name)
+print(Company.company_name, e2.employee_name)
+#Create a parent class Person with method show() that prints "Person details".
+#Create a child class Student. Create an object and call the method.
+class Person:
+    def show(self):
+        print("Person details")
+
+class Student(Person):
+    pass
+
+s = Student()
+s.show()
+#Create a class Vehicle with method move().
+#Create a class Car that inherits Vehicle and call the inherited method.
+class Vehicle:
+    def move(self):
+        print("Vehicle is moving")
+
+class Car(Vehicle):
+    pass
+
+c = Car()
+c.move()
+#Create parent class Animal with method eat().
+#Create child class Dog with its own method bark().
+#Call both methods using a Dog object.
+class Animal:
+    def eat(self):
+        print("Animal is eating")
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog is barking")
+
+d = Dog()
+d.eat()
+d.bark()
+#Create class Employee with method work().
+#Create class Manager that inherits Employee.
+#Create object and call work().
+class Employee:
+    def work(self):
+        print("Employee is working")
+
+class Manager(Employee):
+    pass
+
+m = Manager()
+m.work()
+#Create class Shape with method draw().
+#Create child class Circle that inherits Shape and call draw().
+class Shape:
+    def draw(self):
+        print("Drawing shape")
+class Circle(Shape):
+    pass
+
+
+c = Circle()
+c.draw()
+#Create class Teacher with method teach().
+#Create class MathTeacher that inherits Teacher.
+#Call the inherited method.
+class Teacher:
+    def teach(self):
+        print("Teacher is teaching")
+
+
+class MathTeacher(Teacher):
+    pass
+
+
+mt = MathTeacher()
+mt.teach()
+#Create class Bank with method details().
+#Create child class Account and call parent method using Account object.
+class Bank:
+    def details(self):
+        print("Bank details")
+
+
+class Account(Bank):
+    pass
+
+
+a = Account()
+a.details()
+#Create parent class Computer with method power_on().
+#Create child class Laptop and call inherited method.
+class Computer:
+    def power_on(self):
+        print("Computer is powered on")
+
+
+class Laptop(Computer):
+    pass
+
+
+l = Laptop()
+l.power_on()
+#Create class Mobile with method call().
+#Create class Smartphone that inherits Mobile.
+#Create object and call the method.
+class Mobile:
+    def call(self):
+        print("Calling from mobile")
+
+
+class Smartphone(Mobile):
+    pass
+
+
+s = Smartphone()
+s.call()
+
+
